@@ -1,21 +1,20 @@
 package homework21;
 
-public class Transformer {
+public abstract class Transformer {
     protected String name;
 
     public Transformer(String name) {
         this.name = name;
     }
 
-    public void run() {
-        System.out.println(name + " is running");
+    public String getName() {
+        return name;
     }
 
-    public void fire() {
-        System.out.println(name + " is firing");
-    }
+    public abstract void transform();
 
-    public void charge() {
-        System.out.println(name + " is charging");
+    @Override
+    public String toString() {
+        return "Transformer{name='" + name + "'}";
     }
 }

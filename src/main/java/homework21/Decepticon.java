@@ -1,6 +1,6 @@
 package homework21;
 
-public class Decepticon extends Transformer {
+public class Decepticon extends Transformer implements Action {
     private String teamName;
     private final String eyeColor;
     private boolean kindness;
@@ -28,7 +28,28 @@ public class Decepticon extends Transformer {
         this.kindness = kindness;
     }
 
+    @Override
+    public void fire() {
+        System.out.println(name + " is firing");
+    }
+
+    @Override
+    public void charge() {
+        System.out.println(name + " is charging");
+    }
+
+    @Override
     public void transform() {
         System.out.println(name + " is transforming into ground transport, air transport, weapon or machinery");
+    }
+
+    @Override
+    public String toString() {
+        return "Decepticon{" +
+                "name='" + name + '\'' +
+                ", teamName='" + teamName + '\'' +
+                ", eyeColor='" + eyeColor + '\'' +
+                ", kindness=" + kindness +
+                '}';
     }
 }

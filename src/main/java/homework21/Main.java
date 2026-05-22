@@ -1,5 +1,8 @@
 package homework21;
 
+import java.util.ArrayList;
+import java.util.List;
+
 public class Main {
     public static void main(String[] args) {
         Autobot autobot = new Autobot("Optimus Prime", "Autobots");
@@ -14,5 +17,14 @@ public class Main {
         decepticon.fire();
         decepticon.charge();
         decepticon.transform();
+
+        List<Transformer> transformers = new ArrayList<>();
+        transformers.add(autobot);
+        transformers.add(decepticon);
+
+        System.out.println("Transformers list:");
+        for (Transformer transformer : transformers) {
+            System.out.println(transformer);
+        }
     }
 }
