@@ -15,20 +15,19 @@ public class Decepticon extends Transformer {
     public String getTeamName() {
         return teamName;
     }
-
+    public void setTeamName(String teamName) {
+        this.teamName = teamName;
+    }
     public String getEyeColor() {
         return eyeColor;
     }
-
     public boolean isKindness() {
         return kindness;
     }
-
     public void setKindness(boolean kindness) {
         this.kindness = kindness;
     }
-
     public void transform() {
-        System.out.println(name + " is transforming into ground transport, air transport, weapon or machinery");
+        System.out.println(getName() + " is transforming into ground transport, air transport, weapon or machinery");
     }
 }

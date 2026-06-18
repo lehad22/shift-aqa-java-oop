@@ -11,24 +11,22 @@ public class Autobot extends Transformer {
         this.eyeColor = "blue";
         this.kindness = true;
     }
-
     public String getTeamName() {
         return teamName;
     }
-
+    public void setTeamName(String teamName) {
+        this.teamName = teamName;
+    }
     public String getEyeColor() {
         return eyeColor;
     }
-
     public boolean isKindness() {
         return kindness;
     }
-
     public void setKindness(boolean kindness) {
         this.kindness = kindness;
     }
-
     public void transform() {
-        System.out.println(name + " is transforming into a vehicle");
+        System.out.println(getName() + " is transforming into a vehicle");
     }
 }
