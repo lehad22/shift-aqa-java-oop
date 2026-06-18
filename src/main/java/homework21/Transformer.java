@@ -6,15 +6,12 @@ public abstract class Transformer {
     public Transformer(String name) {
         this.name = name;
     }
-
     public String getName() {
         return name;
     }
-
     public abstract void transform();
-
     @Override
     public String toString() {
-        return "Transformer{name='" + name + "'}";
+        return "Transformer{name='" + getName() + "'}";
     }
 }
